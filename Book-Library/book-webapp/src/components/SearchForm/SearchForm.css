@@ -1,0 +1,19 @@
+.search-form {
+    width: 100%;
+    max-width: 600px;
+}
+
+.search-form-elem {
+    padding: 0.5rem 1.5rem;
+    border-radius: 10px;
+}
+
+.search-form-elem .form-control {
+    font-size: 1.75rem;
+    padding: 0.5rem;
+    opacity: 1;
+}
+
+.search-form-elem .form-control::placeholder {
+    opacity: 0.9;
+}
